@@ -176,4 +176,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/aflashareen/leet/tree/master/1480-running-sum-of-1d-array) |
+## Database
+|  |
+| ------- |
+| [0577-employee-bonus](https://github.com/aflashareen/leet/tree/master/0577-employee-bonus) |
 <!---LeetCode Topics End-->
