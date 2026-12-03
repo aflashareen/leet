@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aflashareen/leet/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2540-minimum-common-value](https://github.com/aflashareen/leet/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/aflashareen/leet/tree/master/2553-separate-the-digits-in-an-array) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/aflashareen/leet/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3248-snake-in-matrix](https://github.com/aflashareen/leet/tree/master/3248-snake-in-matrix) |
 | [3467-transform-array-by-parity](https://github.com/aflashareen/leet/tree/master/3467-transform-array-by-parity) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/aflashareen/leet/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/aflashareen/leet/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/aflashareen/leet/tree/master/2413-smallest-even-multiple) |
 | [2544-alternating-digit-sum](https://github.com/aflashareen/leet/tree/master/2544-alternating-digit-sum) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/aflashareen/leet/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/aflashareen/leet/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3870-count-commas-in-range](https://github.com/aflashareen/leet/tree/master/3870-count-commas-in-range) |
 ## Number Theory
