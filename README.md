@@ -194,4 +194,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0577-employee-bonus](https://github.com/aflashareen/leet/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/aflashareen/leet/tree/master/0584-find-customer-referee) |
 | [1068-product-sales-analysis-i](https://github.com/aflashareen/leet/tree/master/1068-product-sales-analysis-i) |
+| [1075-project-employees-i](https://github.com/aflashareen/leet/tree/master/1075-project-employees-i) |
 <!---LeetCode Topics End-->
