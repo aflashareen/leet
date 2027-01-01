@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/aflashareen/leet/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/aflashareen/leet/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/aflashareen/leet/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/aflashareen/leet/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/aflashareen/leet/tree/master/0268-missing-number) |
 | [1952-three-divisors](https://github.com/aflashareen/leet/tree/master/1952-three-divisors) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/aflashareen/leet/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/aflashareen/leet/tree/master/0392-is-subsequence) |
 ## Divide and Conquer
 |  |
@@ -196,4 +198,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0584-find-customer-referee](https://github.com/aflashareen/leet/tree/master/0584-find-customer-referee) |
 | [1068-product-sales-analysis-i](https://github.com/aflashareen/leet/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/aflashareen/leet/tree/master/1075-project-employees-i) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/aflashareen/leet/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
